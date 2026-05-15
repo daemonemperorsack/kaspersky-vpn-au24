@@ -1,4 +1,4 @@
-
+Kaspersky VPN instant Extension: IP-masking & static-IP is the best Kaspersky VPN extension, featuring IP-masking and static-IP. Secure, fast, and optimized for privacy.
 
 
 
